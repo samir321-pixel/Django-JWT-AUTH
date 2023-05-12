@@ -1,0 +1,4 @@
+
+*.pyc
+auth/__pycache__/permissions.cpython-37.pyc
+*.pyc

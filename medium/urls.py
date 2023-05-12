@@ -11,7 +11,9 @@ router = DefaultRouter()
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('auth/', include('auth.urls')),
+    path('demo/', include('product.urls')),
     path('', include(router.urls)),
+
 ]
 
 if settings.DEBUG:
